@@ -45,6 +45,7 @@
     "logstable",
     "loki",
     "markdown",
+    "matrixchart",
     "opensearch",
     "piechart",
     "prometheus",

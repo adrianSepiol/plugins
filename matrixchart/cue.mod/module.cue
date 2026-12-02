@@ -1,0 +1,13 @@
+module: "github.com/perses/plugins/matrixchart@v0"
+language: {
+	version: "v0.17.1"
+}
+source: {
+	kind: "git"
+}
+deps: {
+	"github.com/perses/shared/cue@v0": {
+		v:       "v0.56.0-beta.2"
+		default: true
+	}
+}
